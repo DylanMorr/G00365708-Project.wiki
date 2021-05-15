@@ -1,7 +1,7 @@
 ## Welcome to my project wiki.
 
 ### Summary of Application:
-My app is a tourism app. It is designed to allow the user to select an area and view local attractions in that area along with flight prices and the weather. It is very user friendly and you have the ability to go back from every page if you picked the wrong selection.
+My app is a tourism app. It is designed to allow the user to select an area and view local attractions in that area along with flight prices and the weather. It is very user friendly and you have the ability to go back from every page if you picked the wrong selection. There is also a GPS button that allows you to get your current coordinates.
 
 ![](https://github.com/DylanMorr/G00365708-Project/blob/main/src/assets/img/firstPage.JPG)
 
