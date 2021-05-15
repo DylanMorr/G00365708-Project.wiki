@@ -1,4 +1,4 @@
-Welcome to my project wiki.
+## Welcome to my project wiki.
 
 ![](https://github.com/DylanMorr/G00365708-Project/blob/main/src/assets/img/firstPage.JPG)
 
