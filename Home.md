@@ -31,4 +31,11 @@ Fourth Page
 ![](https://github.com/DylanMorr/G00365708-Project/blob/main/src/assets/img/donegalFlights.JPG)
 
 Fifth Page
-* If you choose Flight
+* If you choose Flights you will be presented with a page that displays the location you picked in the first page.
+* You will also be given flight prices for the associated area.
+
+![](https://github.com/DylanMorr/G00365708-Project/blob/main/src/assets/img/donegalWeather.JPG)
+
+Sixth Page
+* If you choose Weather you will be presented with a page like the image above.
+* Each page displays 
