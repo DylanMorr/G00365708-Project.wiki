@@ -38,4 +38,4 @@ Fifth Page
 
 Sixth Page
 * If you choose Weather you will be presented with a page like the image above.
-* Each page displays 
+* Each page displays all the necessary knowledge about the weather like the temperature, wind speed and a description of the conditions.
