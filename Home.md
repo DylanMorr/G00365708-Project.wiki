@@ -20,3 +20,5 @@ Third Page
 * You can go view attractions and use a GPS to get your location.
 * Or you can go check flight prices.
 * Or finally you can check the weather for that area.
+
+![](https://github.com/DylanMorr/G00365708-Project/blob/main/src/assets/img/donegalAtt1.JPG)![](https://github.com/DylanMorr/G00365708-Project/blob/main/src/assets/img/donegalAtt2.JPG)
