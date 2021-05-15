@@ -11,6 +11,7 @@ First Page
 Second Page
 * On this page you are given the choice of four areas, Donegal, Paris, Athens or Rome.
 * You can click anywhere on the choice you want to advance to next page.
+* There is a back button in the top left of the page to go back to the first page.
 
 ![](https://github.com/DylanMorr/G00365708-Project/blob/main/src/assets/img/donegalHome.JPG)
 
