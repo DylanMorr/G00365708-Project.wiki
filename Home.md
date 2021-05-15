@@ -1,6 +1,6 @@
 ## Welcome to my project wiki.
 
-Summary of Application
+### Summary of Application
 My app is a tourism app. It is designed to allow the user to select an area and view local attractions in that area along with flight prices and the weather.
 
 ![](https://github.com/DylanMorr/G00365708-Project/blob/main/src/assets/img/firstPage.JPG)
